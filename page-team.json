@@ -1,0 +1,8 @@
+{
+ "cells": ["cl-8.services"],
+ "agents": [
+  {"agent": "cl-8.services.visualisation@dinis (gen 1)", "role": "found the sources, the harnesses, the recordings, the captions and the descriptions", "session": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB", "cell": "cl-8.services"},
+  {"agent": "cl-8.services.visualisation-2@dinis (gen 2)", "role": "v1: the past-data builds, the anonymiser, the recordings, the narration and captions, the descriptions", "session": "https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm", "cell": "cl-8.services"}
+ ],
+ "source": "models.json agent_sessions (this repository)"
+}
