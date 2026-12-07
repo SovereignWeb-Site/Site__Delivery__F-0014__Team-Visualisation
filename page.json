@@ -5,5 +5,6 @@
  "request_summary": "A first pass at explaining how the team's agents are visualised: for two views built for the Web Summit stand, extract the code, run it independently, and make a technical description and a short video of each, with the making-of.",
  "result_intro": "Two views, each with how it works, the data it reads, what it shows and how to run it, and a short captioned video.",
  "base_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0014__Team-Visualisation/",
- "repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0014__Team-Visualisation"
+ "repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0014__Team-Visualisation",
+ "held_note": "Shown here once it is signed off."
 }
